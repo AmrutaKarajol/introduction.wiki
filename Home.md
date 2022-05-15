@@ -1,5 +1,5 @@
 # TEAM INTRODUCTION
 ## MENTOR NAME: 
 |SI.NO|NAMES|ADDRESS|HOBBIES|PHOTOS|
-|-----|-----|-------|-------|---------|------|
-|1.|Amruta Karajol|Bailhongal|Singing,Dancing|
+|-----|-----|-------|-------|------|
+|1.|AMRUTA KARAJOL|BAILHONGAL|TRAVELING,SINGING,DANCING|
