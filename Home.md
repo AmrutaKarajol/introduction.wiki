@@ -1,3 +1,5 @@
 # TEAM INTRODUCTION
-## MENTOR NAME: Prof.B G Koujalagi
-### |NAME|
+## MENTOR NAME: 
+|SI.NO|NAMES|ADDRESS|HOBBIES|PHOTOS|
+|-----|-----|-------|-------|---------|------|
+|1.|Amruta Karajol|Bailhongal|Singing,Dancing|
